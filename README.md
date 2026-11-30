@@ -7,4 +7,4 @@
 - 🔬 Research: hybrid LP + LLM optimization for livestock feed rations
 - 📍 Seoul / Namangan
 
-📫 [LinkedIn](https://www.linkedin.com/in/zokirkhon-kotibkhonov-2997b1202/) · zokirxonkotibxanov@gmail.com
+📫 [LinkedIn](https://www.linkedin.com/in/zokirkhon-kotibkhonov/) · zokirxonkotibxanov@gmail.com
