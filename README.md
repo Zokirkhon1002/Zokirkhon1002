@@ -1,6 +1,6 @@
 # Hi, I'm Zokirkhon 👋
 
-**Founder of [Namo Chorva](https://namochorva.uz)**, livestock management software for sheep, cattle, horse and goat farms in Uzbekistan. Live since November 2026.
+**Founder of [Namo Chorva](https://namochorva.uz/?utm_source=github)**, livestock management software for sheep, cattle, horse and goat farms in Uzbekistan. Live since November 2026.
 
 - 🛠 Stack: TypeScript, NestJS, React, MongoDB
 - 🎓 MSc Computer Engineering @ Chonnam National University, South Korea
